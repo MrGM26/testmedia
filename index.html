@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media - Promax United</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fafafa; color: #1a1a2e; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
+    
+    .header { background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%); padding: 3rem 0; text-align: center; }
+    .header h1 { color: #fff; font-size: 3rem; font-weight: 700; }
+    .header p { color: rgba(255,255,255,0.8); max-width: 600px; margin: 1rem auto 0; }
+    
+    .section-label { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 2rem; }
+    .section-label .bar { height: 4px; width: 2rem; background: #c9a227; border-radius: 9999px; }
+    .section-label span { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #666; }
+    
+    .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; padding: 3rem 0; }
+    
+    .news-card { position: relative; aspect-ratio: 4/3; border-radius: 0.5rem; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1); text-decoration: none; display: block; transition: all 0.3s ease; }
+    .news-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.15); }
+    .news-card:hover .card-image { transform: scale(1.05); }
+    .news-card:hover .hover-border { border-color: rgba(201,162,39,0.5); }
+    
+    .card-image { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform 0.3s ease; }
+    .card-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(26,26,46,0.95) 0%, rgba(26,26,46,0.4) 50%, transparent 100%); }
+    .hover-border { position: absolute; inset: 0; border: 2px solid transparent; border-radius: 0.5rem; transition: border-color 0.3s ease; }
+    
+    .card-content { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 1rem 1.25rem; }
+    .source-badge { background: #c9a227; color: #1a1a2e; padding: 0.25rem 0.625rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 500; width: fit-content; margin-bottom: 0.5rem; }
+    .card-title { color: #fff; font-size: 1rem; font-weight: 600; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .card-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 0.5rem; }
+    .card-date { color: rgba(255,255,255,0.7); font-size: 0.75rem; }
+    .external-icon { width: 1rem; height: 1rem; color: rgba(255,255,255,0.7); }
+    
+    .play-button { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 4rem; height: 4rem; background: rgba(201,162,39,0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.3); transition: all 0.3s ease; }
+    .news-card:hover .play-button { transform: translate(-50%, -50%) scale(1.1); background: #c9a227; }
+    .play-button svg { width: 1.75rem; height: 1.75rem; fill: #1a1a2e; margin-left: 4px; }
+    
+    footer { border-top: 1px solid #e5e5e5; background: rgba(0,0,0,0.02); padding: 2rem 0; text-align: center; }
+    footer p { color: #666; font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+ 
+
+  <main class="container">
+    <section style="padding-top: 3rem;">
+      <div class="section-label">
+        <div class="bar"></div>
+        <span>Latest News</span>
+      </div>
+    </section>
+    
+    <div class="news-grid">
+      <!-- Card 1 -->
+      <a href="https://www.nasdaq.com/press-release/above-food-congratulates-merger-partner-palm-global-technologies-and-subsidiary-palm" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/1news-merger-agreement.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Nasdaq</span>
+          <h3 class="card-title">Above Food Congratulates Merger Partner Palm Global Technologies and Subsidiary Palm Promax Investments</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="https://www.prnewswire.com/news-releases/above-food-congratulates-merger-partner-palm-global-technologies-and-subsidiary-palm-promax-investments-on-landmark-burkina-faso-stablecoin-agreement-and-multi-trillion-dollar-gold--and-mineral-backed-asset-commitment-302594037.html" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/2news-burkina-faso-gold.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">PR Newswire</span>
+          <h3 class="card-title">Above Food Congratulates Palm Global on Landmark Burkina Faso Stablecoin Agreement</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="https://www.investing.com/news/company-news/burkina-faso-partners-with-palm-promax-to-launch-goldbacked-digital-currency-93CH-4308202" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/3news-gold-digital-currency.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Investing.com</span>
+          <h3 class="card-title">Burkina Faso Partners with Palm Promax to Launch Gold-Backed Digital Currency</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 4 -->
+      <a href="https://www.nasdaq.com/press-release/above-food-and-palm-global-execute-definitive-agreement-2025-07-07" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/4news-definitive-agreement.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Nasdaq</span>
+          <h3 class="card-title">Above Food and Palm Global Execute Definitive Agreement</h3>
+          <div class="card-meta">
+            <span class="card-date">Jul 2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 5 -->
+      <a href="https://enterpriseam.com/uae/2025/05/07/promax-united-launches-joint-digital-investment-platform-and-stablecoin-with-palm-global/" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/5news-digital-platform.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Enterprise AM</span>
+          <h3 class="card-title">Promax United Launches Joint Digital Investment Platform and Stablecoin with Palm Global</h3>
+          <div class="card-meta">
+            <span class="card-date">May 2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 6 -->
+      <a href="https://www.prnewswire.com/news-releases/palm-global-partners-with-abu-dhabis-promax-united-to-transform-global-finance-creating-the-worlds-largest-portfolio-of-real-world-asset-backed-investment-products-fixed-income-funds-and-stablecoins-302447256.html" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/6news-abu-dhabi.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">PR Newswire</span>
+          <h3 class="card-title">Palm Global Partners with Abu Dhabi's Promax United to Transform Global Finance</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 7 -->
+      <a href="https://ppi-landing-blond.vercel.app/" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/7news-ppi-platform.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">PPI</span>
+          <h3 class="card-title">Palm Promax Investments - Digital Asset Investment Platform</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 8 -->
+      <a href="https://www.investinegypt.gov.eg/English/NewsAndEvents/News/Pages/PM-witnesses-the-signing-of-an-MoU-establishing-Cairo-International-Financial-Center-in-the-New-Administrative-Capital.aspx" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/23.3.23.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Invest in Egypt</span>
+          <h3 class="card-title">PM Witnesses Signing of MoU Establishing Cairo International Financial Center</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 9 -->
+      <a href="https://www.facebook.com/100064812882317/posts/pfbid0i47vAPzKHNKp1tnAFYaExbmv4JMWgT47zAjABhUfHpnXUDJyaktDAz8LiiTgQpgal/?d=w&mibextid=qC1gEa" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/9news-nft-staking.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Facebook</span>
+          <h3 class="card-title">ISHANG and Earth Exchange Unveil Revolutionary NFT Staking Program</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 10 - YouTube Video -->
+      <a href="https://www.youtube.com/watch?v=Ac17f6NLyws" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/10news-cairo-financial.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="play-button">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <div class="card-content">
+          <span class="source-badge">YouTube</span>
+          <h3 class="card-title">Cairo International Financial Center Announcement</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 11 - YouTube Video -->
+      <a href="https://www.youtube.com/watch?v=UHPgJIZ-vhw" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/11news-mcwm-announcement.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="play-button">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <div class="card-content">
+          <span class="source-badge">YouTube</span>
+          <h3 class="card-title">MCWM Waste-to-Energy Facility Announcement</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 12 -->
+      <a href="https://www.infrapppworld.com/news/consortium-selected-for-us250-million-waste-to-energy-project-in-ecuador" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/12news-waste-energy-ecuador.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">InfraPPP World</span>
+          <h3 class="card-title">Consortium Selected for $250 Million Waste-to-Energy Project in Ecuador</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 13 -->
+      <a href="https://www.gmanetwork.com/news/money/companies/857729/mcwm-plambeck-emirates-to-build-250-million-waste-to-energy-facility/story/" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/13news-waste-energy-philippines.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">GMA News</span>
+          <h3 class="card-title">MCWM, Plambeck-Emirates to Build $250 Million Waste-to-Energy Facility</h3>
+          <div class="card-meta">
+            <span class="card-date">2025</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+
+      <!-- Card 14 -->
+      <a href="https://www.bloomberg.com/news/articles/2011-11-10/plambeck-emirates-may-invest-in-guinea-bissau-fishing-hora-says?embedded-checkout=true" target="_blank" class="news-card">
+        <div class="card-image" style="background-image: url('https://promaxunited.com/wp-content/uploads/2026/01/14news-guinea-bissau-fishing.jpg')"></div>
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="source-badge">Bloomberg</span>
+          <h3 class="card-title">Plambeck Emirates May Invest in Guinea-Bissau Fishing</h3>
+          <div class="card-meta">
+            <span class="card-date">2011</span>
+            <svg class="external-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </div>
+        </div>
+        <div class="hover-border"></div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
